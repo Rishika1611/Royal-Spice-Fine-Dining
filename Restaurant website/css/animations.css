@@ -1,0 +1,362 @@
+.loader-bar::before{
+    animation: loading 2s infinite ease-in-out;
+}
+
+@keyframes loading{
+    0%{
+        transform:translateX(-100%);
+    }
+
+    100%{
+        transform:translateX(300%);
+    }
+}
+
+/* Floating Gold Glow */
+
+.hero-content{
+    animation: heroFade 1.8s ease;
+}
+
+@keyframes heroFade{
+    from{
+        opacity:0;
+        transform:translateY(60px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Scroll Indicator */
+
+.scroll-indicator span{
+    animation: scrollDown 1.5s infinite;
+}
+
+@keyframes scrollDown{
+    0%{
+        opacity:0;
+        transform:translateY(0);
+    }
+
+    50%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:0;
+        transform:translateY(20px);
+    }
+}
+
+/* Realm Cards */
+
+.realm-card{
+    animation: fadeUp .8s ease;
+}
+
+.realm-card:hover{
+    box-shadow:
+    0 20px 50px rgba(212,175,55,.15);
+}
+
+/* Generic Fade Up */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Gallery Hover */
+
+.gallery-grid img:hover{
+    transform:
+    scale(1.05)
+    rotate(1deg);
+
+    box-shadow:
+    0 20px 50px rgba(212,175,55,.15);
+}
+
+/* Button Shine */
+
+.primary-btn{
+    position:relative;
+    overflow:hidden;
+}
+
+.primary-btn::before{
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:-120%;
+
+    width:80px;
+    height:100%;
+
+    background:
+    linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,.5),
+    transparent
+    );
+
+    transform:skewX(-20deg);
+
+    transition:.8s;
+}
+
+.primary-btn:hover::before{
+    left:150%;
+}
+
+/* Floating Cards */
+
+.stat-card,
+.testimonial-card,
+.award{
+    transition:.4s;
+}
+
+.stat-card:hover,
+.testimonial-card:hover,
+.award:hover{
+    transform:translateY(-10px);
+}
+
+/* Gold Pulse */
+
+.logo h2{
+    animation:pulseGold 3s infinite;
+}
+
+@keyframes pulseGold{
+
+    0%{
+        text-shadow:
+        0 0 0 rgba(212,175,55,0);
+    }
+
+    50%{
+        text-shadow:
+        0 0 15px rgba(212,175,55,.7);
+    }
+
+    100%{
+        text-shadow:
+        0 0 0 rgba(212,175,55,0);
+    }
+
+}
+
+/* Chef Image Hover */
+
+.chef-image img,
+.about-image img{
+    transition:.6s;
+}
+
+.chef-image img:hover,
+.about-image img:hover{
+    transform:scale(1.03);
+}
+
+/* Navbar Floating */
+
+.navbar{
+    animation:navbarDrop 1s ease;
+}
+
+@keyframes navbarDrop{
+
+    from{
+        opacity:0;
+        transform:translateY(-50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* Footer Icons */
+
+.social-links a:hover{
+    transform:translateY(-6px) rotate(10deg);
+}
+
+/* Recommendation Result */
+
+#recommendationResult{
+    animation: fadeResult .6s ease;
+}
+
+@keyframes fadeResult{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Floating Particles */
+
+.particle{
+    position:absolute;
+    border-radius:50%;
+    background:rgba(212,175,55,.6);
+
+    animation:floatParticle linear infinite;
+}
+
+@keyframes floatParticle{
+
+    from{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+
+    10%{
+        opacity:1;
+    }
+
+    90%{
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(-100px);
+        opacity:0;
+    }
+
+}
+
+/* Reveal Animation */
+
+.reveal{
+    opacity:0;
+    transform:translateY(50px);
+    transition:all 1s ease;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.active{
+    opacity:1 !important;
+    transform:tanslateY(0) !important;
+}
+
+/* ==========================
+   MENU MODAL
+========================== */
+
+.menu-modal{
+
+    position:fixed;
+    inset:0;
+
+    background:rgba(0,0,0,.85);
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:99999;
+
+    backdrop-filter:blur(10px);
+}
+
+.menu-modal.active{
+    display:flex;
+}
+
+.modal-content{
+
+    width:90%;
+    max-width:800px;
+
+    background:rgba(20,20,20,.95);
+
+    border:1px solid rgba(212,175,55,.3);
+
+    border-radius:30px;
+
+    padding:40px;
+
+    position:relative;
+
+    animation:modalPop .5s ease;
+}
+
+.modal-content h2{
+
+    color:var(--gold);
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    font-family:'Cinzel',serif;
+}
+
+.close-modal{
+
+    position:absolute;
+
+    top:20px;
+    right:30px;
+
+    font-size:2rem;
+
+    cursor:pointer;
+
+    color:var(--gold);
+}
+
+.dish-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px;
+
+    margin-bottom:15px;
+
+    border-radius:15px;
+
+    background:#1a1a1a;
+}
+
+.dish-name{
+    font-weight:600;
+}
+
+.dish-price{
+    color:var(--gold);
+}

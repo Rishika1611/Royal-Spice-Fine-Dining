@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Spice | Fine Dining Experience</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- ========================= -->
+    <!-- LOADING SCREEN -->
+    <!-- ========================= -->
+    <div id="loader">
+        <div class="loader-content">
+            <h1>Royal Spice</h1>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- ========================= -->
+    <!-- CUSTOM CURSOR -->
+    <!-- ========================= -->
+    <div class="cursor"></div>
+
+    <!-- ========================= -->
+    <!-- FLOATING PARTICLES -->
+    <!-- ========================= -->
+    <div id="particles-container"></div>
+
+    <!-- ========================= -->
+    <!-- NAVBAR -->
+    <!-- ========================= -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h2>Royal Spice</h2>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#chef">Chef</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#oracle">Taste Oracle</a></li>
+                <li><a href="#reservation">Reserve</a></li>
+            </ul>
+
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========================= -->
+    <!-- HERO SECTION -->
+    <!-- ========================= -->
+    <section id="home" class="hero">
+
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="assets/videos/hero.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <p class="hero-subtitle">
+                A Journey Through Royal Flavours
+            </p>
+
+            <h1>
+                Welcome To <br>
+                <span>Royal Spice</span>
+            </h1>
+
+            <p class="hero-description">
+                Experience a blend of royal heritage,
+                futuristic elegance and Michelin-inspired dining.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#reservation" class="btn primary-btn">
+                    Reserve Table
+                </a>
+
+                <a href="#menu" class="btn secondary-btn">
+                    Explore Menu
+                </a>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- ========================= -->
+    <!-- ABOUT SECTION -->
+    <!-- ========================= -->
+    <section id="about" class="about">
+
+        <div class="section-heading">
+            <p>Our Story</p>
+            <h2>The Kingdom Of Taste</h2>
+        </div>
+
+        <div class="about-container">
+
+            <div class="about-image">
+                <img src="image/about.jpeg"
+                     alt="Royal Spice Interior">
+            </div>
+
+            <div class="about-content">
+
+                <h3>
+                    Where Tradition Meets Innovation
+                </h3>
+
+                <p>
+                    Royal Spice brings together timeless
+                    culinary traditions and modern gastronomy.
+                    Every dish tells a story of culture,
+                    passion and excellence.
+                </p>
+
+                <p>
+                    Inspired by royal banquets and designed
+                    for the future, our dining experience
+                    transports guests into a world of luxury.
+                </p>
+
+                <a href="#reservation" class="btn primary-btn">
+                 Book Royal Experience
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- FOUR REALMS MENU -->
+    <!-- ========================= -->
+    <section id="menu" class="realms">
+
+        <div class="section-heading">
+            <p>Our Menu</p>
+            <h2>The Four Realms Of Taste</h2>
+        </div>
+
+        <div class="realm-grid">
+
+            <div class="realm-card fire" data-realm="fire">
+              <i class="fas fa-fire"></i>
+             <h3>Realm Of Fire</h3>
+             <p>Bold spices and unforgettable heat.</p>
+            </div>
+
+            <div class="realm-card ocean" data-realm="ocean">
+             <i class="fas fa-water"></i>
+             <h3>Realm Of Ocean</h3>
+             <p>Fresh seafood crafted to perfection.</p>
+            </div>
+
+            <div class="realm-card earth" data-realm="earth">
+             <i class="fas fa-leaf"></i>
+             <h3>Realm Of Earth</h3>
+             <p>Nature-inspired vegetarian creations.</p>
+            </div>
+
+            <div class="realm-card sky" data-realm="sky">
+             <i class="fas fa-cloud"></i>
+             <h3>Realm Of Sky</h3>
+             <p>Chef's signature masterpieces.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- MENU MODALS -->
+    <!-- ========================= -->
+
+    <div id="menuModal" class="menu-modal">
+
+        <div class="modal-content">
+
+         <span class="close-modal">&times;</span>
+
+         <h2 id="modalTitle"></h2>
+
+         <div id="modalDishes"></div>
+
+        </div>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- CHEF SECTION -->
+    <!-- ========================= -->
+    <section id="chef" class="chef">
+
+        <div class="chef-container">
+
+            <div class="chef-image">
+                <img src="image/chef.jpeg"
+                     alt="Master Chef">
+            </div>
+
+            <div class="chef-content">
+
+                <p>Master Chef</p>
+
+                <h2>Adrienne Laurent</h2>
+
+                <p>
+                    With years of culinary expertise,
+                    Chef Adrienne transforms ingredients
+                    into artistic masterpieces.
+                </p>
+
+                <div class="chef-awards">
+
+                    <div class="award">
+                        <h3>25+</h3>
+                        <span>Awards</span>
+                    </div>
+
+                    <div class="award">
+                        <h3>150+</h3>
+                        <span>Signature Dishes</span>
+                    </div>
+
+                    <div class="award">
+                        <h3>20+</h3>
+                        <span>Years Experience</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- STATISTICS -->
+    <!-- ========================= -->
+    <section class="stats">
+
+        <div class="stat-card">
+            <h2 class="counter" data-target="50000">0</h2>
+            <p>Guests Served</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 class="counter" data-target="150">0</h2>
+            <p>Signature Dishes</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 class="counter" data-target="25">0</h2>
+            <p>Awards Won</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 class="counter" data-target="49">0</h2>
+            <p>Customer Rating</p>
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- GALLERY -->
+    <!-- ========================= -->
+    <section id="gallery" class="gallery">
+
+        <div class="section-heading">
+            <p>Gallery</p>
+            <h2>Moments Of Luxury</h2>
+        </div>
+
+        <div class="gallery-grid">
+
+            <img src="image/gallery1.jpeg" alt="Signature dish">
+            <img src="image/about.jpeg" alt="Luxury dining interior">
+            <img src="image/gallery3.jpeg" alt="Dessert masterpiece">
+            <img src="image/gallery4.jpeg" alt="Chef plating dish">
+            <img src="image/gallery5.jpeg" alt="Guests dining">
+            <img src="image/gallery6.jpeg" alt="Cocktail or mocktail presentation">
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- TASTE ORACLE -->
+    <!-- ========================= -->
+    <section id="oracle" class="oracle">
+
+        <div class="section-heading">
+            <p>AI Recommendation</p>
+            <h2>The Taste Oracle</h2>
+        </div>
+
+        <div class="oracle-container">
+
+            <form id="oracleForm">
+
+                <select id="diet">
+                    <option value="">Select Preference</option>
+                    <option>Vegetarian</option>
+                    <option>Non-Vegetarian</option>
+                </select>
+
+                <select id="spice">
+                    <option value="">Spice Level</option>
+                    <option>Mild</option>
+                    <option>Medium</option>
+                    <option>Hot</option>
+                </select>
+
+                <select id="meal">
+                    <option value="">Meal Type</option>
+                    <option>Light</option>
+                    <option>Feast</option>
+                </select>
+
+                <button type="submit"
+                        class="btn primary-btn">
+                    Reveal Recommendation
+                </button>
+
+            </form>
+
+            <div id="recommendationResult"></div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- TESTIMONIALS -->
+    <!-- ========================= -->
+    <section class="testimonials">
+
+        <div class="section-heading">
+            <p>Reviews</p>
+            <h2>What Our Guests Say</h2>
+        </div>
+
+        <div class="testimonial-container">
+
+            <div class="testimonial-card">
+                <p>
+                    “An unforgettable dining experience.”
+                </p>
+                <h4>- Sophia Martin</h4>
+            </div>
+
+            <div class="testimonial-card">
+                <p>
+                    “Luxury and flavour in perfect harmony.”
+                </p>
+                <h4>- Daniel Smith</h4>
+            </div>
+
+            <div class="testimonial-card">
+                <p>
+                    “Every dish felt like a masterpiece.”
+                </p>
+                <h4>- Emily Johnson</h4>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- RESERVATION -->
+    <!-- ========================= -->
+    <section id="reservation" class="reservation">
+
+        <div class="section-heading">
+            <p>Reservations</p>
+            <h2>Request A Royal Table</h2>
+        </div>
+
+        <form class="reservation-form">
+
+            <input type="text"
+                   placeholder="Full Name">
+
+            <input type="email"
+                   placeholder="Email Address">
+
+            <input type="date">
+
+            <input type="time">
+
+            <input type="number"
+                   placeholder="Guests">
+
+            <textarea
+                placeholder="Special Requests">
+            </textarea>
+
+            <button type="submit"
+                    class="btn primary-btn">
+                Reserve Now
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- FOOTER -->
+    <!-- ========================= -->
+    <footer>
+
+        <div class="footer-content">
+
+            <h2>Royal Spice</h2>
+
+            <p>
+                Every meal tells a story.
+                Every guest becomes royalty.
+            </p>
+
+            <div class="social-links">
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+                <a href="#"><i class="fab fa-facebook"></i></a>
+
+                <a href="#"><i class="fab fa-youtube"></i></a>
+
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Royal Spice. All Rights Reserved.
+        </div>
+
+    </footer>
+
+    <!-- ========================= -->
+    <!-- JAVASCRIPT FILES -->
+    <!-- ========================= -->
+    <script src="js/main.js"></script>
+    <script src="js/recommendation.js"></script>
+
+</body>
+</html>
